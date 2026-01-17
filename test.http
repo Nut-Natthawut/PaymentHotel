@@ -1,0 +1,30 @@
+###
+GET http://localhost:3000/api/paymenthotel
+
+###
+GET http://localhost:3000/api/paymenthotel/2
+
+###
+POST http://localhost:3000/api/paymenthotel
+Content-Type: application/json
+
+{
+    "Date": "2026-01-17",
+    "Amount": 1000,
+    "Method": "Cash",
+    "Status": "pending"
+}
+
+###
+PUT http://localhost:3000/api/paymenthotel/4
+Content-Type: application/json
+
+{
+    "Date": "2026-01-18",
+    "Amount": 10000,
+    "Method": "Cash",
+    "Status": "completed"
+}
+
+###
+DELETE http://localhost:3000/api/paymenthotel/3
